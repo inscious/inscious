@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36466731/README.md)
 <div align="center">
 
 # Saul Cortes
