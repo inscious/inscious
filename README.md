@@ -1,178 +1,179 @@
-# Hey, I'm Saul 👋
+[README.md](https://github.com/user-attachments/files/36466731/README.md)
+<div align="center">
 
-### AV Technician · Independent Technology Builder · Systems Enthusiast
+# Saul Cortes
 
-*Building practical software, exploring intelligent systems, and connecting the digital world with real-world technology.*
+### Technology Enthusiast · Independent Builder
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=16&amp;duration=3200&amp;pause=1800&amp;color=79B8FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=44&amp;lines=Turning+ideas+into+working+systems.;Exploring+software+and+intelligent+systems.;Building%2C+testing%2C+and+always+learning." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=16&amp;duration=3200&amp;pause=1800&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=44&amp;lines=Turning+ideas+into+working+systems.;Exploring+software+and+intelligent+systems.;Building%2C+testing%2C+and+always+learning." alt="Turning ideas into working systems. Exploring software and intelligent systems. Building, testing, and always learning." />
+</picture>
+
+[![GitHub](https://img.shields.io/badge/GitHub-inscious-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/inscious)
+![Location](https://img.shields.io/badge/Based_in-San_Diego-0969da?style=flat-square)
+![Learning](https://img.shields.io/badge/Approach-Learning_by_Building-57606a?style=flat-square)
+
+</div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm an audiovisual technician based in San Diego with an interest in software, computer systems, networking, electronics, audio engineering, computer vision, and automation.
+I'm a hands-on technology enthusiast based in San Diego, with a background in the live events and exhibition industry and previous experience working with audiovisual systems.
 
-Working with live events, exhibits, displays, media systems, and technical crews has given me a firsthand perspective on problems that technology could help solve. Many of my ideas begin with something I've encountered at work, an inefficient process, or a system I'd like to understand and improve.
+Outside of work, I enjoy exploring software development, computer hardware, networking, audio, video, computer vision, and automation. Many of my project ideas come from real-world problems, everyday interests, or systems I'd like to understand and improve.
 
-What started as an interest in web development has grown into a portfolio of web applications, native desktop software, hardware-integrated systems, and reusable software engines. I'm particularly interested in building technology that is practical, reliable, adaptable, and useful beyond a single application.
-
-My professional background is in AV, and software engineering is a discipline I'm developing through hands-on experimentation, AI-assisted development, testing, and independent study.
+Software development is a personal pursuit that I'm gradually taking more seriously. I enjoy turning ideas into working prototypes, experimenting with new technologies, and learning through the process of building, testing, and refining them. Over time, I'd like to turn some of these projects into useful products and independent business opportunities.
 
 > **Build concrete. Design abstract.**
 >
-> Solve a real problem first. Build a working system. Improve it, then make the underlying technology reusable wherever it makes sense.
+> Start with a real problem, build something that works, and improve it as you learn.
 
----
+## Areas of Interest
 
-## 🧭 Continuum — A Growing Technology Portfolio
+| Software & Systems | Hardware & Creative Technology |
+| :--- | :--- |
+| Web and native desktop applications | Audiovisual and live event systems |
+| Computer vision and intelligent automation | Networking, IP cameras and self-hosted infrastructure |
+| Local-first software and data management | Audio analysis and digital signal processing |
+| AI-assisted engineering and developer tools | 3D modeling, digital twins and spatial computing |
+| Reusable software engines and architecture | Automotive technology and diagnostics |
 
-Continuum is the umbrella concept I'm developing for a collection of independent software products, shared technologies, and experimental systems. The idea is to build useful applications around real problems while gradually developing reusable foundations that can support future products.
+## Featured Projects
 
-My main areas of interest are:
+A selection of independent projects I'm actively building and exploring. Each has a different level of maturity, from early prototypes to working local applications.
 
-- **Workforce & operations:** Scheduling, field workflows, exhibit production, and operational visibility.
-- **Intelligent infrastructure:** Networking, IP cameras, computer vision, home systems, and spatial awareness.
-- **Audio & creative technology:** Music libraries, signal processing, visualization, and professional media tools.
-- **Native software & automation:** Desktop utilities, system monitoring, developer tools, and AI-assisted workflows.
-- **Spatial & connected systems:** Digital twins, venue mapping, navigation, and hardware integration.
+### Show Board — Workforce Operations
 
-These projects are at different stages of development. Some are working applications, while others are prototypes or long-term research directions.
+A mobile-friendly application for organizing work schedules, work logs, training hours, and documents in one place. Inspired by the coordination challenges of real-world technical crews.
 
----
+- **Current:** Working web application with limited access and ongoing workflow refinement.
+- **Exploring next:** Reporting, administrative workflows, notifications, and improved mobile usability.
 
-## 🚀 Featured Projects
+### Rigora — Exhibit Operations
 
-### 🗓️ Show Board — Workforce Operations
+A platform concept for coordinating exhibit production, preparation, quality checks, inventory, and shop-floor handoffs.
 
-A web application inspired by the needs of technical crews, apprentices, and coordinators. It brings schedules, work logs, apprenticeship hours, and documents into one organized workspace.
+- **Current:** Advanced interactive prototype with production workflows and photo-based progress tracking concepts.
+- **Exploring next:** QR-based inventory, shipment manifests, client updates, role-based access, and multi-location operations.
 
-**Direction:** Mobile-first workforce coordination, administrative workflows, reporting, and more reliable access to operational information.
+### Reticle — Intelligent Camera Systems
 
-**Stage:** Working web application with limited access; ongoing testing and refinement.
+A hardware-integrated project exploring live video, IP cameras, PTZ control, and computer vision. The focus is on reliable hardware interaction and predictable camera behavior.
 
-### 🏗️ Rigora — Exhibit Operations Platform
+- **Current:** Working local prototype with tested video ingestion and camera control.
+- **Exploring next:** Multi-camera monitoring, object tracking, secure remote access, recording, and 3D camera coverage analysis.
 
-An operations platform for exhibit fabrication, preparation, logistics, and shop-floor coordination. Rigora explores workstations, production progress, photo-based quality checks, and digital handoffs between teams.
+### Music Analytics Lab — Music & Audio Intelligence
 
-**Direction:** Inventory, QR-based asset tracking, shipment manifests, client progress updates, role-based workflows, and multi-location operations.
+A local-first music application combining library management, playback, audio analysis, and creative visualizations.
 
-**Stage:** Advanced interactive prototype; physical shop-floor validation is still pending.
+- **Current:** Local prototype with music playback, library import, and audio analysis workspaces.
+- **Exploring next:** Advanced metadata, reference-track comparison, listening analytics, mixing and mastering tools, and intelligent playlist management.
 
-### 📷 Reticle — Intelligent Vision & Camera Systems
+### Sentinel — Native System Monitoring
 
-A hardware-integrated camera project exploring live video, PTZ control, object tracking, and reliable interactions with IP camera systems.
+A Rust-based macOS utility exploring system performance, resource usage, processes, storage, and network diagnostics.
 
-**Direction:** A reusable native computer vision engine, multi-camera monitoring, local recording and analytics, secure remote access, and spatial camera coverage visualization.
+- **Current:** Local developer preview with system monitoring and diagnostic capabilities.
+- **Exploring next:** Deeper performance analysis, storage organization, infrastructure monitoring, and a more comprehensive desktop utility experience.
 
-**Stage:** Working local prototype with tested video and camera-control functionality. Tracking, safety, and broader deployment capabilities remain under development.
+### Development Command Center — Development Orchestration
 
-### 🎵 Music Analytics Lab — Music & Audio Intelligence
+A workspace for organizing software projects, structured development tasks, reviews, and AI-assisted engineering workflows.
 
-A local-first music application combining library management, playback, audio measurement, critical listening, and creative visualization.
+- **Current:** Local prototype with project organization and a read-only interface.
+- **Exploring next:** Supervised agent coordination, parallel development workflows, isolated execution environments, automated verification, and human approval gates.
 
-**Direction:** Advanced metadata and artwork management, reference-track comparison, mixing and mastering instruments, intelligent music organization, playlist reconciliation, and a reusable native DSP engine.
+<details>
+<summary><strong>More projects & concepts</strong></summary>
 
-**Stage:** Working local prototype with playback and analysis workspaces. Advanced analysis, visualization, and library features are being developed.
+<br />
 
-### 🖥️ Continuum Sentinel — Native System Intelligence
-
-A native macOS system-monitoring and utility application built around Rust, exploring performance, storage, processes, network diagnostics, and system visibility.
-
-**Direction:** A cohesive desktop command center for monitoring, diagnostics, automation, and system management.
-
-**Stage:** Local developer preview; not yet a production release.
-
-### 🤖 Development Command Center — AI Development Orchestration
-
-A project and workflow management system designed around the way I organize software development with AI coding agents, independent reviews, and structured verification.
-
-**Direction:** Multi-agent orchestration, task routing, execution tracking, isolated development environments, automated quality gates, and coordinated agent teams with human approval.
-
-**Stage:** Local prototype with a read-only interface. Automated agent execution is not yet connected.
-
----
-
-## 🧪 Additional Projects & Concepts
-
-| Project | Purpose & direction | Stage |
+| Project | Focus | Stage |
 | :--- | :--- | :--- |
-| **Network Toolkit** | Network discovery and documentation, device inventories, topology, troubleshooting, and site management. | Local prototype |
-| **Continuum Home / Home OS** | Local-first home infrastructure, connected devices, cameras, storage, and interactive property digital twins. | Early development & prototyping |
-| **Venue Mapping** | Interactive floor plans, venue navigation, technical infrastructure mapping, and offline spatial data. | Research & prototyping |
-| **Audio Engineering Studio** | Native audio analysis, monitoring instruments, DSP, and eventual plugin integration. | Architecture & research |
-| **Stagecraft** | macOS media playback, visuals, cues, and live show-control workflows. | Local prototype |
-| **Folio** | Local-first photo and video organization, browsing, editing, and export. | Interactive prototype |
-| **IncomeOS** | Cash-flow planning, recurring expenses, and budgeting for variable-income workers. | Early development |
-| **Off-Road Mapping** | Trail exploration, route planning, offline maps, and off-road trip information. | Exploration |
-| **Vehicle Operating Record** | A digital garage for vehicle history, maintenance, parts, modifications, and OBD-II diagnostics. | Product concept |
-| **Field Technology Services** | Practical networking, Wi-Fi, camera, and technology services for homes and small businesses. | Website prototype; pre-launch |
+| **Network Toolkit** | Network discovery, topology, device inventories, site documentation, and troubleshooting. | Local prototype |
+| **Home OS** | Local-first home infrastructure, cameras, connected devices, storage, and interactive property models. | Early development |
+| **Venue Mapping** | Interactive floor plans, technical infrastructure, venue navigation, and offline spatial data. | Research & prototyping |
+| **Audio Engineering Studio** | Native audio measurement, monitoring, DSP, and future audio plugin integration. | Research & architecture |
+| **Stagecraft** | Media playback, visual cues, and live show-control workflows on macOS. | Local prototype |
+| **Folio** | Local-first photo and video management, organization, and editing. | Interactive prototype |
+| **IncomeOS** | Cash-flow planning and expense organization for variable income. | Early development |
+| **Off-Road Mapping** | Trail discovery, route planning, offline maps, and off-road trip tools. | Exploration |
+| **Vehicle Operating Record** | Digital garage, service history, parts, modifications, and OBD-II diagnostics. | Concept |
+| **Field Technology Services** | Practical home and small-business networking, camera, and technology services. | Website prototype |
 
-*Portfolio snapshot: December 2026. Project directions describe intended capabilities, not promises of availability. Local prototypes and developer previews are not public production releases. Some repositories and test environments are private.*
+</details>
 
----
+<sub>Portfolio snapshot: December 2026. Project directions are planned or exploratory, not released features. Most active development happens in private repositories and local environments.</sub>
 
-## ⚙️ Beyond Individual Applications
+## Engineering & Research Interests
 
-A major part of my longer-term direction is developing reusable technology instead of rebuilding the same systems for every project. I want to combine established libraries, frameworks, and hardware capabilities with purpose-built interfaces and tools.
+I'm interested in making software components reusable across different projects rather than rebuilding the same foundations repeatedly.
 
-| Technology initiative | Intended capabilities |
+| Research area | What I'm exploring |
 | :--- | :--- |
-| **Vision Engine** | Video ingestion, computer vision, object tracking, camera calibration, and hardware integration. |
-| **Spatial Engine** | 2D/3D geometry, digital twins, spatial queries, visibility analysis, and interactive environments. |
-| **Audio & DSP Engine** | Audio analysis, spectral processing, measurement instruments, visualization, and reusable native components. |
-| **Network Intelligence** | Device discovery, topology, diagnostics, inventory, and infrastructure monitoring. |
-| **Agent Orchestration** | Structured task execution, coordination, verification, and supervised automation across software projects. |
+| **Computer Vision** | Video pipelines, object tracking, camera calibration, and hardware integration. |
+| **Spatial Systems** | 2D/3D environments, digital twins, spatial queries, and coverage visualization. |
+| **Audio & DSP** | Spectral analysis, audio measurement, visualization, and native signal-processing components. |
+| **Network Intelligence** | Device discovery, infrastructure documentation, monitoring, and diagnostics. |
+| **AI Orchestration** | Coordinated coding agents, task scheduling, automated reviews, and supervised workflows. |
 
-These are evolving technology initiatives, not a claim that every engine is complete or independently released.
+These are areas of active exploration and longer-term engineering goals, not claims of completed standalone engines.
 
----
+## Technologies & Tools
 
-## 🤝 How I Build
+<div align="center">
 
-I use AI coding agents as part of an iterative development workflow, with an emphasis on understanding the problem, defining the product, testing the results, and improving the architecture over time.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,postgres,git,github,bash,linux,cpp,rust,swift,go,blender&amp;perline=9&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,postgres,git,github,bash,linux,cpp,rust,swift,go,blender&amp;perline=9&amp;theme=light" alt="Technologies I use or explore: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, PostgreSQL, Git, GitHub, Bash, Linux, C++, Rust, Swift, Go, and Blender." />
+</picture>
 
-1. **Discover** — Identify a real problem and understand the people or systems involved.
-2. **Design** — Define workflows, user experience, architecture, and boundaries.
-3. **Implement** — Build a working version using focused, structured development tasks.
-4. **Verify** — Test functionality, reproduce issues, review code, and evaluate reliability and safety.
-5. **Refine** — Improve performance, accessibility, maintainability, and usability.
-6. **Reuse** — Extract useful components and interfaces when they can support other products.
+</div>
 
-I'm working toward stronger engineering practices across my projects: version control, automated testing, documentation, security, data portability, and independent review. I'm also continuing to develop my own ability to read, write, and debug code.
-
----
-
-## 🧰 Technologies I'm Learning & Exploring
-
-| Area | Technologies & interests |
+| Area | Tools & technologies |
 | :--- | :--- |
-| **Web & applications** | TypeScript, JavaScript, React, Next.js, APIs, responsive interfaces |
-| **Native & systems** | Rust, C/C++, Swift, macOS, Linux, performance and hardware integration |
-| **Data & infrastructure** | PostgreSQL, local-first storage, networking, DNS, VLANs, IP cameras, self-hosted services |
-| **Audio, video & vision** | DSP, media pipelines, audio measurement, computer vision, PTZ systems |
-| **Spatial computing** | Blender, 3D reconstruction, digital twins, geometry, mapping, visualization |
-| **Engineering workflows** | Git, GitHub, testing, CI, documentation, AI-assisted development and independent review |
+| **Web development** | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| **Native & systems** | Rust, C/C++, Swift, macOS, Linux, Bash |
+| **Data & infrastructure** | PostgreSQL, APIs, networking, local storage, self-hosting |
+| **Media & spatial** | Audio DSP, computer vision, video pipelines, Blender, 3D modeling |
+| **Development workflows** | Git, GitHub, automated testing, CI, documentation, AI coding tools |
 
-These are technologies and domains I've used, studied, or am actively exploring — not a list of expert-level qualifications.
+<sub>Technologies I've used, studied, or am actively exploring; not a list of professional certifications or expert-level skills.</sub>
+
+## How I Build
+
+My approach combines hands-on learning with structured, AI-assisted development. I use coding agents to help implement, debug, and review ideas while staying involved in product decisions, testing, and iteration.
+
+**Discover → Design → Build → Test → Refine → Repeat**
+
+I'm gradually adopting more rigorous practices around version control, security, maintainability, documentation, and independent verification. I also want to improve my own ability to read, write, and debug code.
+
+## Beyond the Screen
+
+Technology is only one part of what I enjoy. Outside my projects, you'll usually find me working out, riding dirt bikes, exploring the outdoors, listening to music, or learning something new about vehicles and mechanical systems.
+
+## GitHub Activity
+
+GitHub is where I organize my projects and share selected experiments. A large portion of my work is currently private while I continue developing and testing it.
+
+<div align="center">
+
+[![GitHub followers](https://img.shields.io/github/followers/inscious?style=flat-square&logo=github&label=Followers&color=0969da)](https://github.com/inscious?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=inscious&style=flat-square&color=0969da&label=Profile+views)
+
+[Public repositories](https://github.com/inscious?tab=repositories) · [Achievements](https://github.com/inscious?tab=achievements)
+
+</div>
 
 ---
 
-## 🔭 Where I'm Headed
+<div align="center">
 
-I'm interested in building more mature native applications, developing reusable high-performance engines, connecting software with physical infrastructure, and turning promising prototypes into dependable products.
+**Stay curious. Keep building. Keep learning.**
 
-Longer term, I want to explore commercial opportunities in field technology, workforce and exhibit operations, intelligent camera systems, audio software, and connected infrastructure — while continuing to learn and build projects that are useful in my own life.
+<sub>Independent projects · Real-world interests · Continuous improvement</sub>
 
----
-
-## 📊 GitHub Activity
-
-GitHub is where I organize my development work and share selected public experiments. Much of my active product development takes place in private repositories.
-
-[Explore My Public Repositories](https://github.com/inscious?tab=repositories) · [GitHub Achievements](https://github.com/inscious?tab=achievements)
-
----
-
-### Thanks for checking out my profile! 👋
-
-*Stay curious. Build with purpose. Keep learning.*
-
-**From real-world problems to working systems — one project at a time.**
+</div>
